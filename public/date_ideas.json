@@ -23,6 +23,261 @@
     { "title": "Vinyl record dig", "emoji": "💿", "desc": "Find a city pop gem and dance to it later." },
     { "title": "Aquarium afternoon", "emoji": "🐠", "desc": "Jellyfish tunnel. Stay forever." },
     { "title": "Bubble tea blind taste test", "emoji": "🧋", "desc": "Five shops, five flavors, one winner." },
-    { "title": "Pixel art date", "emoji": "👾", "desc": "Draw each other as 16-bit sprites." }
+    { "title": "Pixel art date", "emoji": "👾", "desc": "Draw each other as 16-bit sprites." },
+    {
+      "title": "Vinyl Listening Date",
+      "emoji": "🎵",
+      "desc": "Bring albums or playlists and spend the evening rating songs and discovering music together."
+    },
+    {
+      "title": "Jazz Night",
+      "emoji": "🎷",
+      "desc": "Go to a live jazz club for cozy conversations, drinks, and good music."
+    },
+    {
+      "title": "Japan Trip Soundtrack",
+      "emoji": "🎧",
+      "desc": "Create playlists together for Tokyo nights, Kyoto mornings, and Shibuya walks."
+    },
+    {
+      "title": "Karaoke Night",
+      "emoji": "🎤",
+      "desc": "Sing chaotic karaoke songs together, including Japanese city-pop tracks."
+    },
+    {
+      "title": "Indie Gig Date",
+      "emoji": "🎸",
+      "desc": "Attend a small indie concert or live music performance around the city."
+    },
+    {
+      "title": "Metro Music Ride",
+      "emoji": "🚇",
+      "desc": "Share one earbud each and explore random metro stations while listening to music."
+    },
+    {
+      "title": "Thrift Shopping Challenge",
+      "emoji": "🛍️",
+      "desc": "Style each other with thrifted outfits under a budget."
+    },
+    {
+      "title": "Tokyo Fashion Boards",
+      "emoji": "👗",
+      "desc": "Create Pinterest boards inspired by Tokyo streetwear and Japanese fashion aesthetics."
+    },
+    {
+      "title": "Luxury Mall People Watching",
+      "emoji": "✨",
+      "desc": "Visit a luxury mall just to observe fashion, aesthetics, and people."
+    },
+    {
+      "title": "Monochrome Outfit Challenge",
+      "emoji": "🖤",
+      "desc": "Build matching monochrome outfits from your existing wardrobes."
+    },
+    {
+      "title": "Nail Art Date",
+      "emoji": "💅",
+      "desc": "Paint each other's nails while drinking coffee and listening to music."
+    },
+    {
+      "title": "Japan Outfit Planning",
+      "emoji": "👘",
+      "desc": "Plan outfits and looks for your future Japan trip."
+    },
+    {
+      "title": "Film Camera Walk",
+      "emoji": "📷",
+      "desc": "Take candid photos of each other around aesthetic locations in the city."
+    },
+    {
+      "title": "Craft Beer Tasting",
+      "emoji": "🍺",
+      "desc": "Try different craft beers together and rate your favorites."
+    },
+    {
+      "title": "Burger Crawl",
+      "emoji": "🍔",
+      "desc": "Visit multiple burger places in one evening and rank them."
+    },
+    {
+      "title": "Japanese Snack Night",
+      "emoji": "🍡",
+      "desc": "Try imported Japanese snacks and review them together."
+    },
+    {
+      "title": "Smash Burger Cooking Date",
+      "emoji": "🍳",
+      "desc": "Cook homemade burgers together with music playing in the background."
+    },
+    {
+      "title": "Beer and Painting Night",
+      "emoji": "🎨",
+      "desc": "Drink beer while painting random canvases at home."
+    },
+    {
+      "title": "Late Night Ramen Hunt",
+      "emoji": "🍜",
+      "desc": "Explore the city searching for the best ramen spots."
+    },
+    {
+      "title": "Blind Taste Test",
+      "emoji": "😋",
+      "desc": "Taste different beers, chocolates, or Japanese candies while blindfolded."
+    },
+    {
+      "title": "Brewery Hopping",
+      "emoji": "🍻",
+      "desc": "Visit multiple breweries in one night and compare the vibes."
+    },
+    {
+      "title": "Pottery Workshop",
+      "emoji": "🏺",
+      "desc": "Create pottery together and enjoy the messy creative process."
+    },
+    {
+      "title": "Funny Portrait Painting",
+      "emoji": "🖌️",
+      "desc": "Paint each other without worrying about accuracy."
+    },
+    {
+      "title": "Tote Bag Painting",
+      "emoji": "👜",
+      "desc": "Customize tote bags you can later use during your Japan trip."
+    },
+    {
+      "title": "Watercolor Café Date",
+      "emoji": "☕",
+      "desc": "Sit in a café and quietly paint watercolor art together."
+    },
+    {
+      "title": "Travel Journal Creation",
+      "emoji": "📔",
+      "desc": "Start a shared scrapbook or travel journal for Japan memories."
+    },
+    {
+      "title": "Anime Sky Painting",
+      "emoji": "🌌",
+      "desc": "Paint dreamy anime-style skies inspired by Studio Ghibli movies."
+    },
+    {
+      "title": "Miniature Clay Workshop",
+      "emoji": "🧸",
+      "desc": "Make tiny clay food items like sushi, ramen bowls, or cats."
+    },
+    {
+      "title": "Tokyo Simulation Date",
+      "emoji": "🗼",
+      "desc": "Spend a day pretending you're already exploring Tokyo together."
+    },
+    {
+      "title": "Learn Japanese Together",
+      "emoji": "📚",
+      "desc": "Practice basic Japanese phrases and conversation together."
+    },
+    {
+      "title": "Stationery Shopping",
+      "emoji": "✏️",
+      "desc": "Buy cute stationery items that you'll use during your Japan trip."
+    },
+    {
+      "title": "Tokyo Itinerary Planning",
+      "emoji": "🗺️",
+      "desc": "Plan dream activities, restaurants, and neighborhoods for your future trip."
+    },
+    {
+      "title": "Anime Movie Night",
+      "emoji": "🎬",
+      "desc": "Watch emotional or aesthetic Japanese films together."
+    },
+    {
+      "title": "Arcade Date",
+      "emoji": "🕹️",
+      "desc": "Play arcade games and compete at claw machines."
+    },
+    {
+      "title": "Random Train Exploration",
+      "emoji": "🚉",
+      "desc": "Get off at random metro stations and explore unknown areas."
+    },
+    {
+      "title": "Bookstore Date",
+      "emoji": "📚",
+      "desc": "Pick books for each other without explaining your choices."
+    },
+    {
+      "title": "Deep Questions Café Date",
+      "emoji": "💭",
+      "desc": "Ask meaningful questions and get to know each other more deeply."
+    },
+    {
+      "title": "Sunrise Garden Walk",
+      "emoji": "🌅",
+      "desc": "Watch the sunrise together during a peaceful morning walk."
+    },
+    {
+      "title": "Disposable Camera Challenge",
+      "emoji": "📸",
+      "desc": "Use disposable cameras for a month and later develop the photos."
+    },
+    {
+      "title": "Shared Places Map",
+      "emoji": "📍",
+      "desc": "Create a shared map of places you both want to visit before Japan."
+    },
+    {
+      "title": "Rooftop Night",
+      "emoji": "🌃",
+      "desc": "Spend the evening on a rooftop with music, beers, and long conversations."
+    },
+    {
+      "title": "No Phones Date",
+      "emoji": "📵",
+      "desc": "Spend a few hours together without using phones at all."
+    },
+    {
+      "title": "Capsule Wardrobe Planning",
+      "emoji": "👕",
+      "desc": "Build minimalist outfit combinations for your future travels."
+    },
+    {
+      "title": "Teach Each Other Something",
+      "emoji": "🧠",
+      "desc": "Exchange hobbies or skills and learn from each other."
+    },
+    {
+      "title": "Rainy Night Walk",
+      "emoji": "🌧️",
+      "desc": "Go for a late-night walk after rain with snacks and music."
+    },
+    {
+      "title": "Dream Apartment Planning",
+      "emoji": "🏠",
+      "desc": "Design your imaginary Tokyo apartment interiors together."
+    },
+    {
+      "title": "Museum Sketch Date",
+      "emoji": "🖼️",
+      "desc": "Visit an art museum and sketch your favorite exhibits."
+    },
+    {
+      "title": "Matcha Café Crawl",
+      "emoji": "🍵",
+      "desc": "Explore cafés serving matcha desserts and drinks."
+    },
+    {
+      "title": "Travel Podcast Recording",
+      "emoji": "🎙️",
+      "desc": "Record a fun mini podcast talking about your future Japan adventures."
+    },
+    {
+      "title": "5-Song Playlist Exchange",
+      "emoji": "🎶",
+      "desc": "Make short playlists for each other and explain every song choice."
+    }
+  
   ]
 }
+
+
+
+    
