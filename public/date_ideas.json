@@ -1,0 +1,28 @@
+{
+  "ideas": [
+    { "title": "Matcha tasting", "emoji": "🍵", "desc": "Hop between three cafés and rate every matcha latte." },
+    { "title": "Ramen crawl", "emoji": "🍜", "desc": "Find the slurpiest tonkotsu in town." },
+    { "title": "Sakura picnic", "emoji": "🌸", "desc": "Pack onigiri and find a tree to sit under." },
+    { "title": "Karaoke night", "emoji": "🎤", "desc": "Private room. No phones. All J-pop." },
+    { "title": "Sushi making class", "emoji": "🍣", "desc": "Roll your own. Lose at presentation." },
+    { "title": "Arcade date", "emoji": "🕹️", "desc": "Claw machines until one of us wins a plush." },
+    { "title": "Mochi-making afternoon", "emoji": "🍡", "desc": "Pound, fill, dust with kinako." },
+    { "title": "Cat café visit", "emoji": "🐱", "desc": "One hour. Many cats. Zero responsibilities." },
+    { "title": "Cherry blossom walk", "emoji": "🌸", "desc": "Slow walk under the petals at dusk." },
+    { "title": "Studio Ghibli marathon", "emoji": "🎬", "desc": "Totoro, Spirited Away, snacks, blankets." },
+    { "title": "Stargazing rooftop", "emoji": "✨", "desc": "Hot cocoa, fairy lights, count constellations." },
+    { "title": "Boba and bookshop", "emoji": "🧋", "desc": "Brown sugar milk tea, browse stacks for hours." },
+    { "title": "Bake strawberry shortcake", "emoji": "🍰", "desc": "Fluffy sponge, fresh strawberries, cream peaks." },
+    { "title": "Sticker shopping spree", "emoji": "🌷", "desc": "Stationery store haul. Decorate everything." },
+    { "title": "Onsen-style spa day", "emoji": "♨️", "desc": "Soak, sip, do absolutely nothing." },
+    { "title": "Origami night", "emoji": "🦢", "desc": "Fold 1,000 cranes? Maybe 5. Either way cute." },
+    { "title": "Festival night", "emoji": "🏮", "desc": "Yukata, takoyaki, fireworks if we're lucky." },
+    { "title": "Pottery class", "emoji": "🏺", "desc": "Make matching mismatched mugs." },
+    { "title": "Beach sunrise", "emoji": "🌅", "desc": "Set an alarm we'll regret. Worth it." },
+    { "title": "Crepe truck hunt", "emoji": "🍓", "desc": "Sweet, savory, one of each." },
+    { "title": "Vinyl record dig", "emoji": "💿", "desc": "Find a city pop gem and dance to it later." },
+    { "title": "Aquarium afternoon", "emoji": "🐠", "desc": "Jellyfish tunnel. Stay forever." },
+    { "title": "Bubble tea blind taste test", "emoji": "🧋", "desc": "Five shops, five flavors, one winner." },
+    { "title": "Pixel art date", "emoji": "👾", "desc": "Draw each other as 16-bit sprites." }
+  ]
+}

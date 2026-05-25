@@ -1,0 +1,58 @@
+.track {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 18px;
+  height: 64px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.top {
+  bottom: auto;
+  top: 90px;
+}
+
+.cat {
+  position: absolute;
+  bottom: 0;
+  width: 64px;
+  height: 48px;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  animation-name: walkAcross;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+.body {
+  width: 100%;
+  height: 100%;
+  animation: bob 0.35s steps(2) infinite;
+  transform-origin: center bottom;
+}
+
+.reverse {
+  animation-name: walkAcrossReverse;
+}
+
+@keyframes bob {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-3px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes walkAcross {
+  0%   { transform: translateX(-80px); }
+  100% { transform: translateX(calc(100vw + 80px)); }
+}
+
+@keyframes walkAcrossReverse {
+  0%   { transform: translateX(calc(100vw + 80px)) scaleX(-1); }
+  100% { transform: translateX(-80px) scaleX(-1); }
+}
+
+@media (max-width: 640px) {
+  .cat  { width: 52px; height: 40px; }
+  .top  { top: 70px; }
+}

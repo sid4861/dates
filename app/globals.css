@@ -1,0 +1,44 @@
+:root {
+  --pink-100: #fff0f6;
+  --pink-200: #ffd6e7;
+  --pink-300: #ffb3d1;
+  --pink-400: #ff7fb5;
+  --pink-500: #ff4f9a;
+  --pink-600: #e4337f;
+  --cream: #fff8f2;
+  --ink: #5a2a44;
+  --ink-soft: #8a4d6e;
+  --white: #ffffff;
+  --shadow: 0 6px 0 #ffa8cf, 0 14px 24px rgba(255, 79, 154, 0.18);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+body {
+  font-family: "M PLUS Rounded 1c", "Kosugi Maru", system-ui, sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, #ffe7f1 0%, transparent 60%),
+    radial-gradient(900px 500px at 110% 10%, #ffeef7 0%, transparent 60%),
+    linear-gradient(180deg, #fff5fa 0%, #ffe6f0 100%);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 20px 20px, rgba(255, 127, 181, 0.18) 2px, transparent 3px),
+    radial-gradient(circle at 60px 80px, rgba(255, 127, 181, 0.12) 2px, transparent 3px);
+  background-size: 100px 100px, 140px 140px;
+  pointer-events: none;
+  z-index: 0;
+}
